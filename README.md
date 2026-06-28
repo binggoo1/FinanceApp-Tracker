@@ -8,3 +8,4 @@ Nim  : 240403010002
 * Halaman Login
 * Halaman Home / Beranda
 * Halaman Dashboard Keuangan
+* Halaman Profile

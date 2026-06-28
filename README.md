@@ -1,7 +1,6 @@
 FinanceApp - Tracker
 
-Nama : Gandhi abimanyu
-Nim  : 240403010002
+NAMA : Gandhi abimanyu | NPM  : 240403010002
 
 🚀 Fitur Aplikasi
 * Halaman Splash Screen
